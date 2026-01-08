@@ -1,0 +1,154 @@
+.hobbies-section {
+  min-height: 100vh;
+  padding: 100px 20px;
+  background: linear-gradient(180deg, #16213e 0%, #0f3460 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 3rem;
+  margin-bottom: 80px;
+  color: #ffffff;
+  text-shadow: 2px 2px 10px rgba(74, 144, 226, 0.5);
+}
+
+.hobbies-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+  max-width: 1400px;
+  width: 100%;
+}
+
+.hobby-card {
+  flex: 1 1 calc(20% - 30px);
+  min-width: 200px;
+  max-width: 280px;
+  height: 400px;
+  border-radius: 25px;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+  transition: all 0.3s ease;
+}
+
+.hobby-card:hover {
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+}
+
+.hobby-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+}
+
+.hobby-card:hover .hobby-overlay {
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.hobby-content {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+  text-align: center;
+}
+
+.hobby-icon-wrapper {
+  margin-bottom: 30px;
+}
+
+.hobby-icon {
+  font-size: 5rem;
+  color: #ffffff;
+  filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.4));
+  transition: all 0.3s ease;
+}
+
+.hobby-card:hover .hobby-icon {
+  transform: scale(1.1) rotate(5deg);
+}
+
+.hobby-text {
+  transform: translateY(20px);
+}
+
+.hobby-name {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5);
+  writing-mode: horizontal-tb;
+  letter-spacing: 1px;
+}
+
+.hobby-description {
+  font-size: 1.1rem;
+  color: #e0e0e0;
+  opacity: 0.9;
+}
+
+/* Vertical text option - uncomment if you prefer vertical text */
+/*
+.hobby-name {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+}
+*/
+
+@media (max-width: 1200px) {
+  .hobby-card {
+    flex: 1 1 calc(33.333% - 30px);
+  }
+}
+
+@media (max-width: 768px) {
+  .section-title {
+    font-size: 2rem;
+    margin-bottom: 50px;
+  }
+  
+  .hobbies-grid {
+    gap: 20px;
+  }
+  
+  .hobby-card {
+    flex: 1 1 calc(50% - 20px);
+    height: 350px;
+    min-width: 150px;
+  }
+  
+  .hobby-icon {
+    font-size: 4rem;
+  }
+  
+  .hobby-name {
+    font-size: 1.5rem;
+  }
+  
+  .hobby-description {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hobby-card {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+}
